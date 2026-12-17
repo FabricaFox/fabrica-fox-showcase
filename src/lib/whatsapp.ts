@@ -1,5 +1,5 @@
 const WHATSAPP_NUMBER = "5541988870727";
-const DEFAULT_MESSAGE = "Olá! Gostaria de solicitar um orçamento.";
+const DEFAULT_MESSAGE = "Olá! Gostaria de solicitar um orçamento de móvel sob medida. Vou enviar foto do espaço e as medidas.";
 
 const isMobileDevice = () => /Android|iPhone|iPad|iPod|Mobile/i.test(window.navigator.userAgent);
 

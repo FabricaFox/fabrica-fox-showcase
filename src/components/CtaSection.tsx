@@ -10,7 +10,7 @@ const CtaSection = () => {
           Transforme sua ideia em <span className="text-primary">realidade</span>
         </h2>
         <p className="text-muted-foreground text-lg mb-10 max-w-xl mx-auto">
-          Entre em contato pelo WhatsApp e receba um orçamento personalizado. Atendemos todo o Brasil.
+          Entre em contato pelo WhatsApp, mande foto do espaço + medidas e receba um orçamento personalizado. Atendemos Curitiba e região.
         </p>
         <button
           type="button"
